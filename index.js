@@ -1,7 +1,7 @@
 const express = require("express");
 const app = express()
 const cors = require("cors");
-const rota = require("./rotas");
+const rota = require("./src/rotas");
 
 
 
